@@ -1,1 +1,1 @@
-# Laterracotta-demo
+# Laterracotta-demo /settings/pages
